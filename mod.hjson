@@ -1,0 +1,9 @@
+name: tectra-manual-waves
+displayName: "Manual Campaign Waves"
+author: TerraTectra
+description: "Optional manual wave timing for offline Serpulo defense campaign sectors. No stat or resource changes."
+version: "0.1.0"
+minGameVersion: "160.9"
+main: tectra.manualwaves.ManualWaves
+java: true
+hidden: true
