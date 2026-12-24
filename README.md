@@ -9,6 +9,24 @@ Import the `.jar`, not the source-code ZIP or tar.gz. / Импортируйте
 
 SHA-256: `610d57703a0a2e908ba70f43238e5f0119a899b747adc7afc1a69103a641dccb`
 
+## Find it in the game / Где найти в игре
+
+The official [Mindustry mod index](https://github.com/Anuken/MindustryMods/blob/master/mods.json) contains **Manual Campaign Waves** (internal ID `tectra-manual-waves`, release 0.1.0). Search that exact name in the in-game Mods browser, or use the direct JAR above if the beta is not offered by your client. The catalogue groups it under build 160; the actual minimum in its metadata is **160.9**. Only 160.9 desktop headless was tested. The graphical import flow remains unverified.
+
+- **RU:** В меню модов ищите Manual Campaign Waves. Если бета не отображается, скачайте JAR выше. Каталог показывает build 160, фактический минимум 160.9. Проверен лишь 160.9 headless.
+- **DE:** Im Mod-Browser nach Manual Campaign Waves suchen; falls die Beta fehlt, die JAR oben verwenden. Tatsächliches Minimum 160.9, nur Headless 160.9 getestet.
+- **ES:** Busca Manual Campaign Waves en el navegador de mods; si no aparece la beta, usa el JAR de arriba. Mínimo real 160.9, solo probado sin interfaz.
+- **中文：** 在模组浏览器中搜索 Manual Campaign Waves。若没有显示测试版，请下载上方 JAR。实际最低版本为 160.9，仅验证了该版本的无图形模式。
+
+## Troubleshooting / Диагностика
+
+- The mod does not add a new wave button. If the vanilla next-wave button is not available, it leaves the map untouched.
+- Offline Serpulo defense only: a hosted LAN session, attack sectors and Erekir are intentionally excluded.
+- To restore normal waves, switch the option off, return to the menu and reopen the saved sector. Back up the campaign before testing.
+- If reporting a problem, include the exact game build and platform, sector name, whether multiplayer is active, other enabled mods and brief reproduction steps. Do not post save files, personal folder paths or private logs.
+
+RU: Кнопка следующей волны — штатная; мод не добавляет свою. Не работает в сетевых играх, атакующих секторах или на Эрекире. Для возврата обычных волн выключите опцию и заново откройте сектор из меню. В сообщении об ошибке укажите сборку, платформу, сектор, сетевой режим, другие моды и шаги; не прикладывайте личные данные.
+
 ## EN
 Install the JAR through Mods / Import Mod or place it in your game's mods folder and restart. Manual waves are enabled by default; Settings / Manual Campaign Waves switches it off. Only offline Serpulo campaign **defense** sectors with normally enabled manual wave sending are affected. The game's existing next-wave button still works with its native restrictions. Automatic countdown stops; enemies, resources, wave sequence and difficulty are unchanged. Attack sectors, Erekir, custom maps, PvP, editor and network play are untouched. Native save writes restore the automatic rule, then the mod resumes manual mode at the next update. Backup your campaign before testing. Verified on the official headless 160.9 engine, including a real save load without the mod; graphical settings and actual mouse clicks, mobile and other mods are not verified. Desktop Java installation only.
 
