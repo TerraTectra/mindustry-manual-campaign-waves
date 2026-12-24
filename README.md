@@ -1,6 +1,14 @@
 # Manual Campaign Waves 0.1.0
 Original accessibility/gameplay option for Mindustry **v8 build 160.9**. GPL-3.0-only, source included at source/tectra/manualwaves/ManualWaves.java. Created with AI assistance by Tectra. Mindustry is by Anuken and contributors. No game code, assets, network calls or external libraries are distributed in this mod.
 
+## Download / Скачать / Download / Descargar / 下载
+
+**[Download the tested 0.1.0 beta JAR (20 KB)](https://github.com/TerraTectra/mindustry-manual-campaign-waves/releases/download/v0.1.0/tectra-manual-waves-0.1.0.jar)** · [Release notes](https://github.com/TerraTectra/mindustry-manual-campaign-waves/releases/tag/v0.1.0)
+
+Import the `.jar`, not the source-code ZIP or tar.gz. / Импортируйте `.jar`, а не архив исходного кода.
+
+SHA-256: `610d57703a0a2e908ba70f43238e5f0119a899b747adc7afc1a69103a641dccb`
+
 ## EN
 Install the JAR through Mods / Import Mod or place it in your game's mods folder and restart. Manual waves are enabled by default; Settings / Manual Campaign Waves switches it off. Only offline Serpulo campaign **defense** sectors with normally enabled manual wave sending are affected. The game's existing next-wave button still works with its native restrictions. Automatic countdown stops; enemies, resources, wave sequence and difficulty are unchanged. Attack sectors, Erekir, custom maps, PvP, editor and network play are untouched. Native save writes restore the automatic rule, then the mod resumes manual mode at the next update. Backup your campaign before testing. Verified on the official headless 160.9 engine, including a real save load without the mod; graphical settings and actual mouse clicks, mobile and other mods are not verified. Desktop Java installation only.
 
